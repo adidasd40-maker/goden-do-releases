@@ -1,0 +1,9 @@
+{
+  "versionCode": 42,
+  "versionName": "4.2.0-beta",
+  "changelog": "• Обмен списком: кнопки «Поделиться» и «Принять» в разделе «Продукты»\n• Дубликаты при импорте определяются по штрихкоду\n• Исправлено мерцание настроек\n• Дата с упаковки указывается напрямую, без расчёта\n• Умный сканер: GS1, Data Matrix, распознавание дат",
+  "apkUrl": "https://github.com/adidasd40-maker/goden-do-releases/releases/latest/download/goden-do.apk",
+  "publishedAt": "2026-12-06T22:00:00Z",
+  "minVersionCode": 1,
+  "mandatory": false
+}
