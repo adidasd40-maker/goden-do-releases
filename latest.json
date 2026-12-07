@@ -1,9 +1,9 @@
 {
   "versionCode": 63,
   "versionName": "4.7.4-beta",
-  "changelog": "- **Исправлен баннер на экране «Сканер»**: он не отображался, хотя\n  на «Главной» и в «Продуктах» работал.\n  Причина: обёртка контейнера оставалась невидимой —\n  `AdBanner.load()` управляет только своим внутренним контейнером,\n  а внешний так и оставался `GONE`. Теперь схема такая же, как на\n  работающих экранах.",
-  "apkUrl": "https://github.com/adidasd40-maker/goden-do-releases/releases/latest/download/goden-do.apk",
-  "publishedAt": "2026-12-07T13:37:10Z",
+  "changelog": "- **Рекламный баннер закреплён внизу** на «Главной» и в «Продуктах»,\n  как на «Сканере»: при прокрутке он больше не уезжает за экран.\n- Высота баннера подстраивается под рекламу (WRAP_CONTENT вместо\n  жёстких 56 dp) — он не обрезается.",
+  "apkUrl": "https://github.com/adidasd40-maker/goden-do-releases/releases/latest/download/godendo.apk",
+  "publishedAt": "2026-12-07T14:35:26Z",
   "minVersionCode": 1,
   "mandatory": false
 }
